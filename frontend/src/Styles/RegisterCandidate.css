@@ -1,0 +1,117 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: radial-gradient(circle at top, #1e3a8a 0%, #0f172a 45%, #020617 100%);
+  color: #e2e8f0;
+  position: relative;
+  overflow: hidden;
+}
+
+.register-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: rgba(34, 211, 238, 0.16);
+  filter: blur(85px);
+  left: -130px;
+  bottom: -120px;
+}
+
+.register-wrapper {
+  width: min(520px, 100%);
+  background: linear-gradient(145deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.88));
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  padding: 1.6rem;
+  box-shadow: 0 14px 28px rgba(2, 6, 23, 0.35);
+  position: relative;
+  z-index: 1;
+  backdrop-filter: blur(8px);
+}
+
+.register-eyebrow {
+  display: inline-block;
+  margin: 0;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(148, 163, 184, 0.2);
+  color: #bfdbfe;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.76rem;
+}
+
+.register-wrapper h1 {
+  margin: 0.9rem 0 0;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+}
+
+.register-subtitle {
+  margin-top: 0.55rem;
+  margin-bottom: 1.25rem;
+  color: #cbd5e1;
+}
+
+.register-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.field-group {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.field-group label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.field-group input {
+  width: 100%;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #f8fafc;
+  padding: 0.7rem 0.8rem;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.field-group input::placeholder {
+  color: #94a3b8;
+}
+
+.field-group input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.register-btn {
+  margin-top: 0.35rem;
+  border: none;
+  border-radius: 10px;
+  padding: 0.72rem 1rem;
+  font-weight: 700;
+  color: #f8fafc;
+  cursor: pointer;
+  background: linear-gradient(135deg, #2563eb, #22d3ee);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+@media (max-width: 640px) {
+  .register-wrapper {
+    padding: 1.2rem;
+  }
+}

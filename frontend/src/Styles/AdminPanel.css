@@ -1,0 +1,135 @@
+.admin-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: radial-gradient(circle at top, #1e3a8a 0%, #0f172a 45%, #020617 100%);
+  color: #e2e8f0;
+}
+
+.admin-card {
+  width: min(420px, 100%);
+  background: linear-gradient(145deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.85));
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 12px 24px rgba(2, 6, 23, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.admin-card h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+.admin-field {
+  margin-bottom: 0.85rem;
+}
+
+.admin-field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #cbd5e1;
+}
+
+.admin-field input {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: rgba(15, 23, 42, 0.8);
+  color: #f8fafc;
+  outline: none;
+}
+
+.admin-field input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+}
+
+.admin-error {
+  margin: 0.35rem 0 0.9rem;
+  color: #fca5a5;
+}
+
+.admin-btn {
+  border: none;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2563eb, #22d3ee);
+  color: #f8fafc;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+.admin-panel-text {
+  margin: 0 0 1rem;
+  color: #cbd5e1;
+}
+
+.admin-card--wide {
+  width: min(760px, 100%);
+}
+
+.admin-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-bottom: 0.7rem;
+}
+
+.admin-header-row h2 {
+  margin: 0;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.admin-table th {
+  background: rgba(30, 41, 59, 0.8);
+  color: #bfdbfe;
+  font-weight: 600;
+}
+
+.admin-table td {
+  color: #e2e8f0;
+}
+
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 640px) {
+  .admin-card {
+    padding: 1.2rem;
+  }
+
+  .admin-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
